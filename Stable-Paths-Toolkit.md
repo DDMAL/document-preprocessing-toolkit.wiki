@@ -6,14 +6,14 @@ This toolkit provides several methods of identifying and removing the staff line
 
 ##Plugins##
 
-#removeStaves#
-#deleteStablePaths#
-#returnGraphWeights#
-#drawAllStablePaths#
-#trimmedStablePathsWithoutDeletion#
-#trimmedStablePathsWithDeletion#
-#testForVerticalBlackPercentage#
-#deletionStablePathDetection#
-#drawColorfulStablePaths#
-#findStablePaths#
-#displayWeights#
+###removeStaves###
+###deleteStablePaths###
+###returnGraphWeights###
+###drawAllStablePaths###
+###trimmedStablePathsWithoutDeletion###
+###trimmedStablePathsWithDeletion###
+###testForVerticalBlackPercentage###
+###deletionStablePathDetection###
+###drawColorfulStablePaths###
+###findStablePaths###
+###displayWeights###
